@@ -1,4 +1,4 @@
-name: Java CICD Pipeline - Container Based 
+name: Java CICD Pipeline - Container Based
 
 on:
   push:
@@ -12,7 +12,7 @@ jobs:
   build:
     name: Build with Maven
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 15 
 
     container:
       image: maven:3.9-eclipse-temurin-17
